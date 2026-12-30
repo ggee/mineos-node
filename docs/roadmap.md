@@ -1,9 +1,5 @@
 # MineOS project roadmap
 
-## Security and dependencies
-
-- Replace the POSIX login fallback while preserving OS-account sign-in, group permissions, and rootless support.
-
 ## Runtime and tooling
 
 - Move the production runtime to Node.js 26 LTS and update native addons as needed.
@@ -12,7 +8,7 @@
 
 ## Web interface and game profiles
 
-- Replace AngularJS, Angular Sanitize, and Angular Translate. Upgrade or remove vendored jQuery, jQuery UI, Bootstrap, and legacy plugins.
+- Replace AngularJS, Angular Sanitize, and Angular Translate. Upgrade or remove legacy plugins.
 - Replace the hard-coded Bedrock catalog with an official download source, retire Waterfall and Travertine from the default catalog, and update profile providers to use official HTTPS endpoints where available.
 - Add reusable workflows for common server operations, expand per-file history and rollback, and make Java runtime selection clearer in the web UI.
 
